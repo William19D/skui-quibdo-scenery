@@ -6,6 +6,19 @@ It has the colourful control tower with its beacon, the terminal with its interi
 
 There are no static aircraft: the stands are free for yours.
 
+## Screenshots
+
+Taken in X-Plane.
+
+![Terminal, tower and car park](screenshots/01_terminal_and_car_park.jpg)
+
+| | |
+|---|---|
+| ![Entrance of the terminal](screenshots/02_terminal_entrance.jpg)<br>Entrance of the terminal | ![Terminal from the apron (the Cessna is not part of the scenery)](screenshots/03_terminal_from_the_apron.jpg)<br>Terminal from the apron (the Cessna is not part of the scenery) |
+| ![Control tower and fire station](screenshots/04_tower_and_fire_station.jpg)<br>Control tower and fire station | ![Apron from above (the Cessna is not part of the scenery)](screenshots/05_apron_from_above.jpg)<br>Apron from above (the Cessna is not part of the scenery) |
+| ![Fire station](screenshots/06_fire_station.jpg)<br>Fire station | ![Shopping centre and footbridge](screenshots/07_shopping_centre_and_footbridge.jpg)<br>Shopping centre and footbridge |
+| ![Threshold 13](screenshots/08_threshold_13.jpg)<br>Threshold 13 | ![Displaced threshold 31](screenshots/09_threshold_31.jpg)<br>Displaced threshold 31 |
+
 ## Download
 
 | Simulator | File |
@@ -30,7 +43,7 @@ In X-Plane 11 the lamps light the ground at night only with HDR on. The `README.
 
 ## Status
 
-V1 passes every automatic check of the project, but it has not been tested inside X-Plane 11 or X-Plane 12 yet. If something looks wrong, open an [issue](https://github.com/William19D/skui-quibdo-scenery/issues) with a screenshot and the file `Log.txt`.
+V1 passes every automatic check of the project and was opened in X-Plane on 24 December 2026: the screenshots above are from that test. There is no confirmed test in X-Plane 12 yet. If something looks wrong, open an [issue](https://github.com/William19D/skui-quibdo-scenery/issues) with a screenshot and the file `Log.txt`.
 
 ## What is in this repository
 
