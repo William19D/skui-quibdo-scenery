@@ -1,0 +1,46 @@
+{{ICAO}} - El Caraño Airport, Quibdo, Colombia - X-Plane 12
+Version {{VERSION}}
+
+INSTALL
+1. Install these free libraries first. They are not included: they belong to their authors.
+{{LIBRARIES}}
+2. Remove or disable any other scenery of {{ICAO}} in Custom Scenery: both would be mixed.
+3. Copy the folder {{FOLDER}} into X-Plane 12/Custom Scenery. The result must be:
+     X-Plane 12/Custom Scenery/{{FOLDER}}/Earth nav data/apt.dat
+4. Start X-Plane 12 once and close it.
+5. Open Custom Scenery/scenery_packs.ini. {{FOLDER}} must be above Global Airports and above any orthophoto or mesh.
+
+STATUS
+Version {{VERSION}} passes every automatic check of the project, but nobody has reported a test in X-Plane 12 yet.
+
+WHAT TO SEE FIRST
+- The control tower with its coloured mosaic and beacon, from the apron and from the plaza.
+- The check-in hall of the terminal, with its counters and the logos of the airlines.
+- The footbridge between the terminal and the shopping centre.
+- The apron, with the stands and marks of the 2025 parking chart.
+
+GOOD TO KNOW
+- Stand 4 is diagonal and covers stands 4A and 4B: use either it or those two.
+- The fire station is complete, as it was before the earthquake of 10 August 2026.
+- The runway falls about 10 m from end 31 to end 13. The scenery follows the terrain of your mesh, so a wall may be slightly buried.
+
+NO AIRCRAFT
+The stands are free for yours.
+
+ASSUMED (no photo shows it)
+- The inside of the bridge, its two doors and the second floor of the new terminal behind the first bay.
+- The rear walls of the fire station and of the SATENA annex.
+- Walls, windows and colours of the houses; their plan and number of floors come from OpenStreetMap.
+- MP Cargo and Aerocarga show a plain name, because no official logo file was found.
+
+ROADS
+The scenery hides the roads of the simulator inside the airport. If one still crosses it, open an issue with a screenshot (address below).
+
+IF SOMETHING LOOKS WRONG
+Open an issue with a screenshot and the file Log.txt: https://github.com/William19D/skui-quibdo-scenery/issues
+
+CREDITS
+Models, textures and ground were made for this scenery. Dated photos, videos and satellite images were used only as reference and are not included.
+Names and logos of airlines and companies belong to their owners; they appear because they are at the real airport.
+Contains data from OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright
+Not for real navigation.
