@@ -79,8 +79,10 @@ none of them is in this project or in the package.
 | Running track | S02 (about 2018): dark grey lanes with a reddish fringe; V07 (2024-09-25, 75.5 s): the whole track is faded red with a pale outer edge | V07 | it is six years newer, and the lanes of the satellite image have been covered since |
 
 ## Assumed (no photo found)
+
 | Element | Assumption | Told in |
 |---------|------------|----------------------|
+| Tyre marks of the runway | one per touchdown zone, along the runway; the length follows the strength in `airport.json`, because the asphalt is too dark on the satellite images to see the real ones | the notes of the package |
 | Runway and taxiway lights | colours from A01; the distance between them is that of the simulator | the notes of the package |
 | Town side of the link beyond s -489 | hidden by the bridge in every picture: the windows continue with the same pitch | the notes of the package |
 | Small marks of the apron | widths of lines, height of letters and tone of the ghosts from two video frames; stands 3, 4A, 4B and 4 were not seen on any picture after the chart | the notes of the package |

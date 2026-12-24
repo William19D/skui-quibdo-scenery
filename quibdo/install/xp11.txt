@@ -35,6 +35,7 @@ ASSUMED (no photo shows it)
 - The rear walls of the fire station and of the SATENA annex.
 - Walls, windows and colours of the houses; their plan and number of floors come from OpenStreetMap.
 - MP Cargo and Aerocarga show a plain name, because no official logo file was found.
+- The length of the tyre marks at both thresholds: the asphalt is too dark on the satellite images to see them.
 
 ROADS
 If a road of the simulator crosses the airport, open an issue with a screenshot (address below).
