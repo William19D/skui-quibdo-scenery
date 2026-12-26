@@ -26,6 +26,8 @@ Taken in X-Plane.
 | X-Plane 12 | [`SKUI_XP12_v1.0.0.zip`](https://github.com/William19D/skui-quibdo-scenery/releases/download/v1.0.0/SKUI_XP12_v1.0.0.zip) |
 | X-Plane 11 (11.30 or later) | [`SKUI_XP11_v1.0.0.zip`](https://github.com/William19D/skui-quibdo-scenery/releases/download/v1.0.0/SKUI_XP11_v1.0.0.zip) |
 
+Free to use, share and convert, never for sale: see [License](#license).
+
 Each ZIP brings everything made for this scenery: buildings with their interiors, own ground and paint, fence, 3D grass, palms, houses, masts, signs and night lights, plus our own vehicles: fire truck 08 and the INVERSA tractors, carts, stairs and belt loader. Only the four free libraries listed below are separate: private cars, taxis, people, most trees, some generic service vehicles and the base texture of the pavement come from them.
 
 ## Install
@@ -54,8 +56,19 @@ V1 passes every automatic check of the project and was opened in X-Plane on 24 D
 | `quibdo/buildings/`, `quibdo/objects/` | Code of each building and object |
 | `quibdo/research/` | Where each measurement comes from, and what is assumed |
 | `quibdo/install/` | Text of the `README.txt` of each package |
+| `LICENSE.txt` | What you may do with all this, and what not |
 
 The reference photos and satellite images are not here: they belong to their authors. The tool that builds and exports the scenery from these sources is not public.
+
+## License
+
+**Free, and it has to stay free:** [CC BY-NC-SA 4.0](LICENSE.txt), © 2026 William19D.
+
+- **You may** use it, share it, change it, convert it to any other simulator, use its models and textures in other free projects, and use it for education.
+- **You must** give credit to William19D and keep this same license in what you publish.
+- **You may not** sell the scenery, its models, its textures or a conversion, or ask for money to download them. The author will take legal action against whoever does it.
+
+[LICENSE.txt](LICENSE.txt) also says what is not covered, because it belongs to others: names and logos, map data and the free libraries.
 
 ## Credits
 
